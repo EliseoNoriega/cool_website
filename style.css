@@ -1,0 +1,90 @@
+body{
+    background-color: rgba(1, 1, 52, 0.936);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-left: ;
+
+}
+
+
+.button_section button:not(:last-child){
+    
+    color: white;
+    border: unset;
+    background: unset;
+    margin-right: 10px;
+
+}
+
+
+h4{
+    color: rgb(168, 168, 16);
+}
+
+h1{
+    color: white;
+}
+
+p{
+    color: white;
+}
+
+.center{
+    padding-top: 8%;
+    padding-left: 10%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.center_text{
+    min-width: 25%;
+    max-height: 20%;
+    padding-right: 5%;
+}
+
+.world{
+    padding-right: 10%;
+}
+
+.lower_bar{
+    display: flex;
+    background-color: white;
+    justify-content: space-evenly;
+    width: 100%;
+    padding-top: 2.5%;
+    padding-bottom: 2.5%;
+}
+
+.lower_bar button{
+    background: unset;
+    border: unset;
+    color: blue;
+    
+}
+
+.bottom_bar{
+    
+    padding-top: 1%;
+    
+    display: flex;
+    background-color: rgb(241, 238, 235);
+    width: 100%;
+    justify-content: center;
+
+}
+
+.bottom_bar h1 {
+    color:black;
+    padding-left: 15%
+}
+
+.bottom_bar p{
+    color: black;
+    padding-bottom: 5%
+}
